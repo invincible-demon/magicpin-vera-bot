@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.env
+node_modules/
+package-lock.json
+expanded/
+test_out.txt
+py_test.txt
